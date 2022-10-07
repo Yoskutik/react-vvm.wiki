@@ -1,1 +1,0 @@
-You can visit [a website](https://yoskutik.github.io/react-vvm/#/getting-started) to read how to install and use this package.
